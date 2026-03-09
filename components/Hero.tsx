@@ -1,4 +1,4 @@
-export default function Hero(): JSX.Element {
+export default function Hero() {
   return (
     <section className="relative py-32 bg-gradient-hero text-white overflow-hidden">
       {/* Animated Background Elements */}

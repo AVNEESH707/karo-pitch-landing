@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function About(): JSX.Element {
+export default function About() {
   return (
     <section className="py-20 bg-white">
       <div className="max-w-4xl mx-auto px-6">

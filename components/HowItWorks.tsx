@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function HowItWorks(): JSX.Element {
+export default function HowItWorks() {
   const steps = [
     { num: 1, title: "Apply with your pitch deck", icon: "📝" },
     { num: 2, title: "Get shortlisted by KaroStartup", icon: "✅" },

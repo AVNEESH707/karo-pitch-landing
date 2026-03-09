@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function StatsSection(): JSX.Element {
+export default function StatsSection() {
   const stats = [
     { number: "2000+", label: "Founders Connected", icon: "👥" },
     { number: "150+", label: "Investors Participated", icon: "💼" },

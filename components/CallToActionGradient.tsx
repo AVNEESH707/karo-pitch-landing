@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function CallToActionGradient(): JSX.Element {
+export default function CallToActionGradient() {
   return (
     <section className="min-h-screen bg-gradient-to-r from-purple-500 to-blue-500 flex items-center justify-center py-20 relative overflow-hidden">
       {/* Animated Background Elements */}

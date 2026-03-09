@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Categories(): JSX.Element {
+export default function Categories() {
   const categories = [
     { name: "D2C Brands", icon: "🛍️", color: "from-pink-500 to-rose-500" },
     { name: "Consumer Startups", icon: "🎯", color: "from-blue-500 to-indigo-500" },

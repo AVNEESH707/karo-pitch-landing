@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function ValueProp(): JSX.Element {
+export default function ValueProp() {
   const values = [
     {
       title: "Democratizing Access",

@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function CTA(): JSX.Element {
+export default function CTA() {
   return (
     <section className="relative py-32 bg-gradient-cta text-white overflow-hidden">
       {/* Decorative Elements */}

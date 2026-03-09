@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function WhyKaroPitch(): JSX.Element {
+export default function WhyKaroPitch() {
   const reasons = [
     {
       title: "For Founders",

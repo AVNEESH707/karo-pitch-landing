@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Benefits(): JSX.Element {
+export default function Benefits() {
   const benefits = [
     {
       title: "Direct Access to Investors",

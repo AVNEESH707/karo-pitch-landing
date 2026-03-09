@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Process(): JSX.Element {
+export default function Process() {
   const features = [
     {
       title: "Free Registration",

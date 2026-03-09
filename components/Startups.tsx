@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Startups(): JSX.Element {
+export default function Startups() {
   const startups = [
     { name: "EcoKart", category: "D2C", desc: "Sustainable eco-friendly products brand", badge: "🌿" },
     { name: "FarmConnect", category: "AgriTech", desc: "Direct farmer to consumer supply chain", badge: "🌾" },

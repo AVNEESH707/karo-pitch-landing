@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function KaroStartup(): JSX.Element {
+export default function KaroStartup() {
   return (
     <section className="py-20 bg-gradient-to-br from-indigo-50 to-purple-50">
       <div className="max-w-5xl mx-auto px-6">

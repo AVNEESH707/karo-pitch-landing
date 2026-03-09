@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function FeaturesHighlight(): JSX.Element {
+export default function FeaturesHighlight() {
   const features = [
     {
       title: "Lightning Fast Access",

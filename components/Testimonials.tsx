@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Testimonials(): JSX.Element {
+export default function Testimonials() {
   const testimonials = [
     {
       name: "Raj Kumar",

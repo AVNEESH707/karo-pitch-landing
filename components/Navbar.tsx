@@ -1,4 +1,4 @@
-export default function Navbar(): JSX.Element {
+export default function Navbar() {
   return (
     <nav className="sticky top-0 z-50 flex justify-between items-center px-6 py-4 bg-white shadow-soft backdrop-blur-md bg-opacity-95">
       <h1 className="text-2xl font-bold gradient-text">Karo Pitch</h1>

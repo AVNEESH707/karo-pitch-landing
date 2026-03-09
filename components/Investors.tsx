@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Investors(): JSX.Element {
+export default function Investors() {
   const investorTypes = [
     { type: "Angel Investors", count: "50+", icon: "⭐" },
     { type: "VC Firms", count: "20+", icon: "🏢" },
